@@ -1,61 +1,20 @@
-# 💻 Lukas Matias
+# 🛡️ Lukas Matias de Araújo
 
-**`Desenvolvedor Front-end`**
+![Blue Team / SOC](https://img.shields.io/badge/Focus-SOC%20L1%20%7C%20Blue%20Team-blue?style=flat-square)
+![ADS Status](https://img.shields.io/badge/Degree-ADS%20(4%C2%BA%20Semestre)-success?style=flat-square)
 
-Me chamo Lukas, tenho 19 anos e sou natural da cidade de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Universidade Nove de Julho. Sou apaixonado por tecnologia e estou sempre em busca de conhecimento.
-
-<p align="left">
-    <a href="https://github.com/lukas22Lm?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/lukas22Lm?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/lukas22Lm?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/lukas22Lm?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+Estudante de Análise e Desenvolvimento de Sistemas (4º semestre) focado em **Segurança da Informação** e em transição de carreira para **Analista SOC L1**. Atualmente, dedico meus estudos à arquitetura de redes Cisco, administração Linux e monitoramento via SIEM.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🛠️ Tecnologias e Estudos Atuais
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Javascript"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+- **Redes & Infraestrutura:** Cisco Packet Tracer, Sub-roteamento (VLSM), Roteamento Estático/Dinâmico, VLANs.
+- **Sistemas Operacionais & Segurança:** Linux (Bash/CLI), Fundamentos de SIEM (Wazuh), Segurança de Redes.
+- **Linguagens & Banco de Dados:** Java, SQL.
 
-<br/>
+---
+
+### 🎯 Objetivos
+- Atuar em operações de segurança da informação (Blue Team / SOC L1).
+- Documentar laboratórios práticos de redes e segurança no GitHub.
