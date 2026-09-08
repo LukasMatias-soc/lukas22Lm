@@ -11,7 +11,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (4º semestre) focado em **S
 
 - **Redes & Infraestrutura:** Cisco Packet Tracer, Sub-roteamento (VLSM), Roteamento Estático/Dinâmico, VLANs.
 - **Sistemas Operacionais & Segurança:** Linux (Bash/CLI), Fundamentos de SIEM (Wazuh), Segurança de Redes.
-- **Banco de Dados SQL.
+- Banco de Dados SQL.
 
 ---
 
