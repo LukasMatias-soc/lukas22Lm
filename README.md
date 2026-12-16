@@ -1,20 +1,15 @@
-# 🛡️ Lukas Matias de Araújo
+# Lukas Matias de Araújo
+**Suporte Técnico de TI | Nível 1 (N1)**
 
-![Blue Team / SOC](https://img.shields.io/badge/Focus-SOC%20L1%20%7C%20Blue%20Team-blue?style=flat-square)
-![ADS Status](https://img.shields.io/badge/Degree-ADS%20(4%C2%BA%20Semestre)-success?style=flat-square)
+Estudante do 5º semestre de Análise e Desenvolvimento de Sistemas na UNINOVE, buscando uma oportunidade em Suporte Técnico N1. Aqui eu documento meus laboratórios práticos.
 
-Estudante de Análise e Desenvolvimento de Sistemas (4º semestre) focado em **Segurança da Informação** e em transição de carreira para **Analista SOC L1**. Atualmente, dedico meus estudos à arquitetura de redes Cisco, administração Linux e monitoramento via SIEM.
+## Conhecimentos técnicos
+- **Windows:** diagnóstico de conectividade, CMD, processos e impressoras
+- **Active Directory:** usuários, senhas, grupos, OUs e ingresso no domínio
+- **Redes:** DNS, DHCP, gateway, máscara de sub-rede e VLANs
+- **Ferramentas:** Microsoft 365, Google Workspace, RDP, AnyDesk e TeamViewer
+- **Linux:** terminal, gerenciamento de pacotes, logs e Shell Script
 
----
-
-### 🛠️ Tecnologias e Estudos Atuais
-
-- **Redes & Infraestrutura:** Cisco Packet Tracer, Sub-roteamento (VLSM), Roteamento Estático/Dinâmico, VLANs.
-- **Sistemas Operacionais & Segurança:** Linux (Bash/CLI), Fundamentos de SIEM (Wazuh), Segurança de Redes.
-- Banco de Dados SQL.
-
----
-
-### 🎯 Objetivos
-- Atuar em operações de segurança da informação (Blue Team / SOC L1).
-- Documentar laboratórios práticos de redes e segurança no GitHub.
+## Projetos
+- **Active Directory** (em desenvolvimento): Windows Server 2022 e Windows 11
+- **Redes:** VLANs e roteamento no Cisco Packet Tracer
